@@ -1,1 +1,4 @@
-* [Test](Create-and-Access-Host)
+
+* Basics
+    * [Create and Access Host](Create-and-Access-Host)
+* Navigation
